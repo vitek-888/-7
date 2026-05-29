@@ -1,0 +1,49 @@
+
+# Dependencies
+node_modules/
+.expo/
+.expo-shared/
+
+# Environment
+.env
+.env.local
+.env.production
+backend/.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+analytics/__pycache__/
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+
+# Database
+*.sqlite
+*.db
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Docker
+docker-compose.override.yml
+
+# Keys / Secrets
+*.pem
+*.key
+credentials.json
